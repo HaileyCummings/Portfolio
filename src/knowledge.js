@@ -46,7 +46,7 @@ TOOLS
 - If asked whether she has used a tool that is not listed as used, say you do not have that information, or that it was studied if listed as studied. Never claim hands-on experience that is not listed.
 
 PROJECTS
-- PM Arsenal: four tools a project manager uses weekly (Risk Scanner, Executive Briefing Generator, Capacity Tracker, AI Scenario Roleplay). In progress on GitHub.
+- PM Arsenal: four tools a project manager uses weekly (Risk Scanner, Executive Briefing Generator, Capacity Tracker, AI Scenario Roleplay). In progress; the code is not public yet.
 - Survivor-support platform: her next build, shown as a case study and concept (not a live service) for people leaving abusive situations: a private incident log, an evidence packet for investigators, plain-language legal-process answers, and trained volunteers to attend court. Designed around safety on a shared device and a trustworthy log.
 - Job-search pipeline automation: connects Gmail, Outlook, and Sheets so applications, follow-ups, and leads land in one tracker.
 - Trip 33: group trip coordination app with energy-aware pacing; MVP spec, constraint taxonomy, and data schema complete.

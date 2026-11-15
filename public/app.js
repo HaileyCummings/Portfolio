@@ -250,7 +250,7 @@
   }
 
   /* ---------- Now building: latest repositories from GitHub ---------- */
-  const feed = $('#gh-feed');
+  const feed = null; // GitHub feed paused while repositories are private
   if (feed) {
     const ago = (iso) => {
       const d = Math.max(0, Math.round((Date.now() - new Date(iso)) / 864e5));
