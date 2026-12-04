@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Resource list</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;max-width:700px;margin:auto;padding:4.5rem 1.25rem 2rem;line-height:1.6;background:#F7F4EE;color:#2F3E46}
+h1{color:#47685A;margin-top:0}
+#exit{position:fixed;top:.75rem;right:.75rem;background:#A63D32;color:#fff;border:0;padding:.8rem 1.2rem;border-radius:8px;font-weight:700;cursor:pointer}
+label{display:inline-block;margin:.5rem 1rem .5rem 0;font-weight:600}
+select{padding:.6rem;margin-left:.25rem;background:#fff;color:#2F3E46;border:2px solid #47685A;border-radius:8px;font-size:1rem}
+.card{background:#fff;border:1px solid #CAD8CE;border-left:6px solid #47685A;border-radius:12px;padding:1.25rem;margin:1.25rem 0}
+.card b{color:#47685A}
+.note{background:#F3E9D2;padding:1rem;border-radius:10px}
+:focus-visible{outline:3px solid #2F3E46;outline-offset:2px}
+</style>
+</head>
+<body>
+<button id="exit">Quick exit</button>
+<h1>SafeHouse</h1>
+<p class="note"><b>In development. No listings are available yet.</b> For real help in the US, call the National Domestic Violence Hotline: 1-800-799-7233. In an emergency, call 911. Quick exit doesn't erase your browser history.</p>
+<label>Area <select id="area"><option value="">All</option><option>Houston</option><option>Prairie View</option></select></label>
+<label>Need <select id="need"><option value="">All</option><option value="Legal">Legal help</option><option>Shelter</option><option>Funding</option></select></label>
+<div id="list" aria-live="polite"></div>
+<script>
+// Shell: add a listing only after it's vetted. Set verified to the review date.
+const resources = [
+ {name:"Legal help (placeholder)",area:"Houston",need:"Legal",info:"Listing pending vetting",verified:""},
+ {name:"Legal help (placeholder)",area:"Prairie View",need:"Legal",info:"Listing pending vetting",verified:""},
+ {name:"Shelter (placeholder)",area:"Houston",need:"Shelter",info:"Listing pending vetting",verified:""},
+ {name:"Shelter (placeholder)",area:"Prairie View",need:"Shelter",info:"Listing pending vetting",verified:""},
+ {name:"Funding (placeholder)",area:"Houston",need:"Funding",info:"Listing pending vetting",verified:""},
+ {name:"Funding (placeholder)",area:"Prairie View",need:"Funding",info:"Listing pending vetting",verified:""}
+];
+const $ = id => document.getElementById(id);
+function show(){
+  const m = resources.filter(r => (!$("area").value || r.area === $("area").value) && (!$("need").value || r.need === $("need").value));
+  $("list").innerHTML = m.map(r => `<div class="card"><b>${r.name}</b><br>${r.need} · ${r.area}<br>${r.info}<br><small>${r.verified ? "Last verified: " + r.verified : "Not yet verified"}</small></div>`).join("") || "<p>No matches. Try a wider filter.</p>";
+}
+$("area").onchange = $("need").onchange = show;
+const leave = () => location.replace("https://weather.com");
+$("exit").onclick = leave;
+addEventListener("keydown", e => e.key === "Escape" && leave());
+show();
+</script>
+</body>
+</html>
