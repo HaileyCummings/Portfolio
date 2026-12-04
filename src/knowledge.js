@@ -41,8 +41,8 @@ SKILLS
 - Data, Python, and AI engineering: builds with Python, SQL, and Power BI; building projects in public.
 
 TOOLS
-- Used in her own work: Python, SQL, Power BI, Tableau, Hadoop and Spark (three years or more), Jupyter, R and scikit-learn, PyTorch and TensorFlow, AWS, Azure, and Google Cloud, Claude, ChatGPT and Copilot, LLM APIs, LangChain and LangGraph, Hugging Face, RAG, LangSmith and Langfuse, MCP, n8n and Zapier, REST and webhooks, OAuth and API keys, pytest, GitHub Actions, Salesforce, Smartsheet, Composio (connecting Gmail, Outlook, and Google Sheets), Jira, Confluence, GitHub, Cloudflare Workers, SharePoint, Microsoft Teams, PowerPoint, Excel, the ADKAR model, and human review rubrics for acceptance checks.
-- Studied, not claimed as production experience: Postman, FastAPI, embeddings, vector stores such as Chroma, FAISS, pgvector, and Pinecone, Promptfoo and Ragas, and Docker.
+- Used in her own work: Python, SQL, Power BI, Tableau, Hadoop and Spark (three years or more), Jupyter, R and scikit-learn, PyTorch and TensorFlow, AWS, Azure, and Google Cloud, Claude, ChatGPT and Copilot, LLM APIs, LangChain and LangGraph, Hugging Face, RAG, LangSmith and Langfuse, MCP, n8n and Zapier, REST and webhooks, OAuth and API keys, pytest, GitHub Actions, FastAPI, Pydantic, Uvicorn, Flask, Next.js, React, TypeScript, HTML, CSS, JavaScript, Tailwind CSS, D3.js, TopoJSON, Render, Salesforce, Smartsheet, Composio (connecting Gmail, Outlook, and Google Sheets), Jira, Confluence, GitHub, Cloudflare Workers, SharePoint, Microsoft Teams, PowerPoint, Excel, the ADKAR model, and human review rubrics for acceptance checks.
+- Studied, not claimed as production experience: Postman, embeddings, vector stores such as Chroma, FAISS, pgvector, and Pinecone, Promptfoo and Ragas, and Docker.
 - If asked whether she has used a tool that is not listed as used, say you do not have that information, or that it was studied if listed as studied. Never claim hands-on experience that is not listed.
 
 PROJECTS
