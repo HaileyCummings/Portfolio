@@ -340,3 +340,5 @@
     guided.forEach((s) => gio.observe(s));
   }
 })();
+// Wake the free-tier Praxis host when a visitor shows interest in the demo link. One request per page view, no timers.
+(function(){var done=false;function wake(){if(done)return;done=true;try{fetch('https://praxis-q5tl.onrender.com/ready',{mode:'no-cors',cache:'no-store',keepalive:true});}catch(e){}}document.querySelectorAll('a[href^="https://praxis-q5tl.onrender.com"]').forEach(function(l){['pointerenter','focus','touchstart'].forEach(function(t){l.addEventListener(t,wake,{once:true,passive:true});});});})();
