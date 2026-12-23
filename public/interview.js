@@ -37,7 +37,7 @@
     const p = links.length && el('p');
     if (p) links.forEach((l, i) => p.append(i ? ' · ' : '', el('a', { href: l.url, textContent: l.label, rel: 'noopener' })));
     return el('article', { className: 'video' },
-      player(v),
+      (v.src || v.embed) ? player(v) : null,
       el('h4', { textContent: v.title }),
       el('p', { className: 'meta', textContent: [v.duration, ...(v.skills || [])].filter(Boolean).join(' · ') }),
       el('p', { textContent: v.description || '' }),

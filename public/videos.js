@@ -1,6 +1,8 @@
 /* Interview Me library. To publish a recording, add one object to VIDEOS. Nothing else to edit.
    Keep files under 25 MiB (the Cloudflare Workers asset limit), or use a YouTube or Vimeo embed.
 
+   An entry with no src or embed shows as a card with its links only.
+
    {
      category: 'watch-me-build',          // an id from VIDEO_CATEGORIES
      title: 'Title of the recording',
@@ -24,4 +26,19 @@ window.VIDEO_CATEGORIES = [
   { id: 'case-studies', title: 'Enterprise Case Studies', about: 'Relevant professional experience and measurable outcomes.' }
 ];
 
-window.VIDEOS = [];
+window.VIDEOS = [
+  {
+    category: 'watch-me-build',
+    title: 'InsomniYap: Build an asset risk assessment tool in Python',
+    description: 'A guided walkthrough inspired by my work on APEX, with CSV handling, type conversion, risk-based filtering, and a debugging moment left in on purpose.',
+    skills: ['Python', 'CSV data', 'Debugging'],
+    links: [{ label: 'Watch on LinkedIn', url: 'https://lnkd.in/p/g-DCswyQ' }]
+  },
+  {
+    category: 'watch-me-build',
+    title: 'InsomniYap: From Python script to tested backend API',
+    description: 'Questionable bedtimes, legitimate engineering: taking a risk assessment script from CSV ingestion to a tested API.',
+    skills: ['Python', 'SQLite', 'SQL', 'FastAPI'],
+    links: [{ label: 'Watch on LinkedIn', url: 'https://lnkd.in/p/gtYkzS_3' }]
+  }
+];
