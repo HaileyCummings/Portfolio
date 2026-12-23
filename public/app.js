@@ -27,7 +27,7 @@
   const captionText = $('#caption-text');
   const LINES = [
     "Hey, that's me!",
-    "I'm Hailey. I run the plan, and I build with AI."
+    "I'm Hailey. I turn business problems into working solutions."
   ];
   const timers = [];
   const anims = [];
@@ -179,7 +179,9 @@
 
   /* ---------- Optional voice greeting: appears only if /audio/hello.mp3 exists ---------- */
   const hear = $('#hear');
-  fetch('audio/hello.mp3', { method: 'HEAD' })
+  // The recording still says the old line. Set to true after you replace audio/hello.mp3.
+  const HELLO_RECORDED = false;
+  if (HELLO_RECORDED) fetch('audio/hello.mp3', { method: 'HEAD' })
     .then((r) => {
       if (!r.ok || !(r.headers.get('content-type') || '').includes('audio')) return;
       const audio = new Audio('audio/hello.mp3');
@@ -206,12 +208,8 @@
     });
   });
 
-  /* ---------- Toolkit: tally and current stage ---------- */
-  const tools = $$('.tk-tools li');
-  const usedCount = tools.filter((li) => li.dataset.status === 'used').length;
-  const tally = $('#tk-tally');
-  if (tally) tally.textContent = usedCount + ' of ' + tools.length + ' tools in my work';
-
+  /* ---------- Toolkit: current stage ---------- */
+  
   const stageLinks = $$('.tk-steps a');
   if ('IntersectionObserver' in window && stageLinks.length) {
     const byId = new Map(stageLinks.map((a) => [a.getAttribute('href').slice(1), a]));
@@ -246,38 +244,6 @@
   if (resume) {
     fetch('Hailey-Cummings-Resume.pdf', { method: 'HEAD' })
       .then((r) => { if (r.ok && (r.headers.get('content-type') || '').includes('pdf')) resume.hidden = false; })
-      .catch(() => {});
-  }
-
-  /* ---------- Now building: latest repositories from GitHub ---------- */
-  const feed = null; // GitHub feed paused while repositories are private
-  if (feed) {
-    const ago = (iso) => {
-      const d = Math.max(0, Math.round((Date.now() - new Date(iso)) / 864e5));
-      if (d < 1) return 'today';
-      if (d < 30) return d + (d === 1 ? ' day ago' : ' days ago');
-      const m = Math.round(d / 30);
-      return m < 12 ? m + (m === 1 ? ' month ago' : ' months ago') : 'over a year ago';
-    };
-    fetch('https://api.github.com/users/HaileyCummings/repos?sort=pushed&per_page=12', { headers: { Accept: 'application/vnd.github+json' } })
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((repos) => {
-        const list = repos.filter((r) => !r.fork && r.name.toLowerCase() !== 'pm-arsenal').slice(0, 4);
-        if (!list.length) return;
-        feed.textContent = '';
-        list.forEach((r) => {
-          const li = document.createElement('li');
-          const a = document.createElement('a');
-          a.href = r.html_url; a.rel = 'noopener'; a.textContent = r.name;
-          li.appendChild(a);
-          if (r.description) { const p = document.createElement('p'); p.style.margin = '0'; p.textContent = r.description; li.appendChild(p); }
-          const m = document.createElement('span');
-          m.className = 'gh-meta';
-          m.textContent = [r.language, 'updated ' + ago(r.pushed_at)].filter(Boolean).join(' · ');
-          li.appendChild(m);
-          feed.appendChild(li);
-        });
-      })
       .catch(() => {});
   }
 

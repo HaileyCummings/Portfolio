@@ -2,10 +2,10 @@
 // Rule of thumb: if it is not written here, the assistant says it does not know.
 export const KNOWLEDGE = `
 ABOUT HAILEY CUMMINGS
-- Senior project and change management consultant with 11 years of enterprise experience. Based in the Houston, Texas area.
+- Turns complex business problems into working technical solutions. About eleven years of enterprise delivery experience, with newer hands-on software engineering. Based in the Houston, Texas area.
 - Education: Master of Public Administration, Pennsylvania State University. Bachelor of Science in Public Service Leadership, University of Houston-Clear Lake.
 - Credentials: PMP; IBM AI Engineering Professional Certificate (completed); IBM RAG and Agentic AI Professional Certificate.
-- Looking for: director-level leadership roles and hybrid roles that bridge project management and AI engineering, including forward-deployed engineer roles.
+- Looking for: AI Solutions Engineer, Forward Deployed Engineer, AI Deployment Engineer, and similar roles (Customer Engineer, Solutions Engineer, AI Implementation Engineer, Applied AI Engineer).
 
 COMPANIES SHE HAS SUPPORTED
 - Teams at Chevron, Electronic Arts, HPE, and Sysco have trusted her with their programs.
@@ -17,7 +17,7 @@ CAREER PATH (use this to explain why her path is unusual and useful)
 - Led an AI tooling change management program at a large global software company (October 2025 to September 2026) using ADKAR and hybrid project management methods, moving teams from pilot to everyday use. That contract has ended.
 - Worked as a fractional consultant for Fortune 500 clients since August 2024.
 - Now building hands-on in Python and AI engineering: completed the IBM AI Engineering Professional Certificate, and builds public projects (below).
-- Why the combination matters: she can sit with executives and customers to find the real problem, scope and de-risk the work, then build and ship prototypes and get people to actually use them. Forward-deployed and AI program roles need exactly that mix of customer trust, delivery discipline, and technical fluency.
+- Why the combination matters: she can sit with executives and customers to find the real problem, scope and de-risk the work, then build and ship prototypes and get people to actually use them. Forward-deployed and solutions engineering roles need exactly that mix of customer trust, delivery discipline, and technical fluency.
 - Honest limits: her hands-on AI engineering experience is newer than her delivery and change experience. If asked directly about depth, say so plainly and point to the projects as evidence of how she learns.
 
 WORK EXAMPLES (general terms only)
@@ -41,20 +41,14 @@ SKILLS
 - Data, Python, and AI engineering: builds with Python, SQL, and Power BI; building projects in public.
 
 TOOLS
-- Used in her own work: Python, SQL, Power BI, Tableau, Hadoop and Spark (three years or more), Jupyter, R and scikit-learn, PyTorch and TensorFlow, AWS, Azure, and Google Cloud, Claude, ChatGPT and Copilot, LLM APIs, LangChain and LangGraph, Hugging Face, RAG, LangSmith and Langfuse, MCP, n8n and Zapier, REST and webhooks, OAuth and API keys, pytest, GitHub Actions, FastAPI, Pydantic, Uvicorn, Flask, Next.js, React, TypeScript, HTML, CSS, JavaScript, Tailwind CSS, D3.js, TopoJSON, Render, Salesforce, Smartsheet, Composio (connecting Gmail, Outlook, and Google Sheets), Jira, Confluence, GitHub, Cloudflare Workers, SharePoint, Microsoft Teams, PowerPoint, Excel, the ADKAR model, and human review rubrics for acceptance checks.
-- Studied, not claimed as production experience: Postman, embeddings, vector stores such as Chroma, FAISS, pgvector, and Pinecone, Promptfoo and Ragas, and Docker.
+- Used in her own work: Python, SQL, Power BI, Tableau, Hadoop and Spark (three years or more), Jupyter, R and scikit-learn, PyTorch and TensorFlow, AWS, Azure, and Google Cloud, Claude, ChatGPT and Copilot, LLM APIs, LangChain and LangGraph, Hugging Face, RAG, LangSmith and Langfuse, MCP, n8n and Zapier, REST and webhooks, OAuth and API keys, pytest, GitHub Actions, FastAPI, Pydantic, Uvicorn, Flask, Next.js, React, TypeScript, HTML, CSS, JavaScript, Tailwind CSS, D3.js, TopoJSON, Render, Salesforce, Smartsheet, Composio (connecting Gmail, Outlook, and Google Sheets), Jira, Confluence, GitHub, Cloudflare Workers, SharePoint, Microsoft Teams, PowerPoint, Excel, the ADKAR model, and human review rubrics for acceptance checks, embeddings, pgvector, and Docker.
+- Studied, not claimed as production experience: Postman, Chroma, FAISS, Pinecone, Promptfoo, and Ragas.
 - If asked whether she has used a tool that is not listed as used, say you do not have that information, or that it was studied if listed as studied. Never claim hands-on experience that is not listed.
 
 PROJECTS
-- SafeHouse: resource finder for people leaving abuse, in development. A shell with placeholders and no listings yet, not a live service. Legal help first, filters by area and need, quick-exit button. Page: /safehouse/
-- Diaspora: pilot in development that helps Black people explore culture and family roots. Interactive globe, nine countries, sourced connections, family-tracing starting points. Content is incomplete and awaits community review. Page: /diaspora/
+- Praxis: assessment prototype built on PostgreSQL 16 with row-level security and pgvector, FastAPI, and 164 passing tests. Invented people and data. Live demo: https://praxis-q5tl.onrender.com . Code: https://github.com/HaileyCummings/praxis .
 - APEX: supplier-delay decision-support prototype with fictional data, built using Python, FastAPI, and pytest. Traces delays to milestones, ranks by estimated cost, records human approval. The brief is template-based, not AI-generated. Live demo: https://apex-demo-tn81.onrender.com . Code: https://github.com/HaileyCummings/apex . Not affiliated with any automaker.
-- PM Arsenal: four tools a project manager uses weekly (Risk Scanner, Executive Briefing Generator, Capacity Tracker, AI Scenario Roleplay). In progress; the code is not public yet.
-- Survivor-support platform: her next build, shown as a case study and concept (not a live service) for people leaving abusive situations: a private incident log, an evidence packet for investigators, plain-language legal-process answers, and trained volunteers to attend court. Designed around safety on a shared device and a trustworthy log.
-- Job-search pipeline automation: connects Gmail, Outlook, and Sheets so applications, follow-ups, and leads land in one tracker.
-- Trip 33: group trip coordination app with energy-aware pacing; MVP spec, constraint taxonomy, and data schema complete.
-- Kids' digital safety app and course: phone etiquette and online safety for ages seven to sixteen, early stage.
-- This site, built on Cloudflare.
+- Diaspora: pilot in development that helps Black people explore culture and family roots. Interactive globe, nine countries, sourced connections, family-tracing starting points. Content is incomplete and awaits community review. Page: /diaspora/
 
 CONTACT
 - Email: haileyscummings@outlook.com
